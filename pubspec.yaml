@@ -3,7 +3,7 @@ description: >-
   Pure Dart Nordic Semiconductor BLE DFU (Legacy DFU, Secure DFU, and
   Buttonless DFU) library with pluggable BLE and archive transports for
   Flutter and Dart.
-version: 0.1.0
+version: 0.1.1
 repository: https://github.com/javycoder/nordic_dfu_flutter
 issue_tracker: https://github.com/javycoder/nordic_dfu_flutter/issues
 topics:

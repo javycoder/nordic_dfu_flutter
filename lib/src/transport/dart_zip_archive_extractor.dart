@@ -47,7 +47,7 @@ class DartZipArchiveExtractor implements DfuArchiveExtractor {
     }
     try {
       final Uint8List bytes = await file.readAsBytes();
-      return extractFromBytes(bytes);
+      return await extractFromBytes(bytes);
     } on DfuError {
       rethrow;
     } catch (error) {

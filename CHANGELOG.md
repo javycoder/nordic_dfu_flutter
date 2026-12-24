@@ -1,3 +1,10 @@
+## 0.1.1
+
+* Set English as the default `README.md` for `pub.dev` and moved the Chinese
+  guide to `README_zh.md`.
+* Fixed a Dart 3.14 `unawaited_return_in_try_block` static analysis warning in
+  `DartZipArchiveExtractor.extractFromFile`.
+
 ## 0.1.0
 
 * Initial release of `nordic_dfu_flutter`.
